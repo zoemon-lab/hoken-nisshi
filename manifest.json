@@ -1,0 +1,27 @@
+{
+  "name": "ホケンニッシ｜出席・来室から保健日誌を自動で",
+  "short_name": "ホケンニッシ",
+  "description": "学級ごとの欠席・遅刻・早退と、保健室に来た子の記録を入れるだけで、その日の保健日誌ができあがります。子どもが自分で答える受付の画面つき。出席率、学年別の来室数、水質・天気、特記の下書き、日誌と月報の印刷まで。PINで暗号化して保存します。",
+  "id": "/hoken-nisshi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#be185d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
